@@ -2,7 +2,7 @@
 	"name": "m9sweeper-wdio-testing",
 	"type": "module",
 	"devDependencies": {
-		"@badisi/wdio-harness": "^3.0.3",
+		"@badisi/wdio-harness": "^4.3.0",
 		"@puppeteer/browsers": "^2.1.0",
 		"@types/jasmine": "^4.3.5",
 		"@wdio/cli": "^8.32.3",
