@@ -50,8 +50,8 @@
   "devDependencies": {
     "@angular-builders/custom-webpack": "~17.0.0",
     "@angular-devkit/build-angular": "^17.1.2",
-    "@angular-eslint/schematics": "^17.2.1",
-    "@angular/cli": "^17.1.2",
+    "@angular-eslint/schematics": "^21.1.0",
+    "@angular/cli": "^21.1.0",
     "@angular/compiler": "^17.1.2",
     "@angular/compiler-cli": "^17.1.2",
     "@angular/language-service": "^17.1.2",
