@@ -93,8 +93,8 @@
     "yaml": "^2.3.4"
   },
   "devDependencies": {
-    "@nestjs/cli": "^10.3.0",
-    "@nestjs/schematics": "^10.1.0",
+    "@nestjs/cli": "^10.4.9",
+    "@nestjs/schematics": "^10.2.3",
     "@nestjs/testing": "^10.3.0",
     "@types/amqplib": "^0.10.4",
     "@types/express": "^4.17.21",
